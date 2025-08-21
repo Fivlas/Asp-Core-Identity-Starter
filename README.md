@@ -15,7 +15,7 @@ A minimalistic starter template for building authentication APIs using ASP.NET C
 
 ### Prerequisites
 
--   [.NET 8 SDK](https://dotnet.microsoft.com/download)
+-   [.NET 10 SDK](https://dotnet.microsoft.com/download)
 -   [PostgreSQL](https://www.postgresql.org/download/)
 
 ### Setup
